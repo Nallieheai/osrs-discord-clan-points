@@ -6,7 +6,7 @@ export async function getVariablePointsCompetition(participants: ParticipationWi
     return participants.map(participant => {
         const points = Math.floor(participant.progress.gained / eligibleAmount);
         return ({
-            "user": participant.player.displayName,
+            "user": participant.player.username,
             "points": points >= maxPoints ? maxPoints : points,
             "xp": formatNumber(participant.progress.gained)
         });

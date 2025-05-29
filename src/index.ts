@@ -19,8 +19,8 @@ import { getVariablePointsCompetition } from "./services/IronRelax";
 
     // const totalPoints = await fetchPointsFromCollectionLog("Nallieheai", "Iron Relax", 5657);
     // const eligibleParticipants = await getEligibleCompetitionParticipants(wom, 66593, 500 * 10 ** 3, ["Iron Relax (Europe)"]);
-    const eligibleParticipants = await getEligibleCompetitionParticipants(wom, 75234, 1 * 10 ** 5);
-    const userPoints = await getVariablePointsCompetition(eligibleParticipants, 1 * 10 ** 5, 10);
 
+    const eligibleParticipants = await getEligibleCompetitionParticipants(wom, 89920, 1);
+    const userPoints = await getVariablePointsCompetition(eligibleParticipants, 1, 10);
     userPoints.forEach(data => console.log(`${data.user} gets ${data.points} points! (${data.xp})`));
 })();
